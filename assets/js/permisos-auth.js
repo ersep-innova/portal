@@ -86,7 +86,7 @@
         setLoginStatus(error.message || "No fue posible iniciar sesión.", "error");
       } finally {
         submit.disabled = false;
-        submit.textContent = "Ingresar";
+        submit.innerHTML = 'Ingresar a mis permisos <span aria-hidden="true">→</span>';
       }
     });
   }

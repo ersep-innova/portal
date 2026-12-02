@@ -15,7 +15,7 @@
         <img src="../../assets/img/institucional/logo-ersep.png" alt="ERSeP">
         <div><strong>Permisos de Salida</strong><span>Gestión interna · RR.HH.</span></div>
       </div>
-      <nav class="perm-nav" aria-label="Módulos">
+      <nav class="perm-nav" aria-label="Secciones de Recursos Humanos">
         <button class="active agent-only-nav" data-view="dashboard"><span>⌂</span> Inicio</button>
         <button class="agent-only-nav" data-view="nuevo"><span>＋</span> Nuevo permiso</button>
         <button class="agent-only-nav" data-view="mios"><span>▤</span> Mis permisos</button>
@@ -24,8 +24,7 @@
         <button class="role-only" data-role="ADMIN" data-view="admin"><span>⚙</span> Administración</button>
       </nav>
       <div class="perm-sidebar-footer">
-        <a class="perm-back perm-back-strong" href="../../">← Regresar al portal</a>
-        <span class="perm-support-mini">Soporte RR.HH.<br><strong>ersep.capacitaciones@gmail.com</strong></span>
+        <span class="perm-support-mini">Consultas a Recursos Humanos<br><strong>ersep.capacitaciones@gmail.com</strong></span>
       </div>
     </aside>
 
@@ -33,12 +32,11 @@
       <div class="perm-service-bar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
       <header class="perm-topbar">
         <div class="perm-title-wrap">
-          <span class="perm-kicker">ERSeP · Gestión interna</span>
+          <span class="perm-kicker">ERSeP / Recursos Humanos</span>
           <h1>Permisos de Salida</h1>
-          <p>Solicitudes, autorizaciones y seguimiento de RR.HH.</p>
+          <p>Solicitá y seguí tus permisos desde un solo lugar.</p>
         </div>
         <div class="perm-top-actions">
-          <a class="perm-portal-btn" href="../../" aria-label="Regresar al Portal de Innovación y Análisis de Datos">← Regresar al portal</a>
           <div class="perm-user" id="user_widget" hidden>
             <div class="perm-avatar" id="user_avatar">U</div>
             <div class="perm-user-copy"><strong id="user_name">Usuario</strong><span id="user_roles"></span></div>
@@ -52,27 +50,33 @@
         <div class="perm-login-layout">
           <div class="perm-login-card">
             <img class="perm-login-logo" src="../../assets/img/institucional/logo-ersep.png" alt="ERSeP">
-            <div class="perm-eyebrow">Acceso interno</div>
-            <h2>Sistema de Permisos de Salida</h2>
-            <p>Ingresá con tu número de legajo y tu DNI. Tus datos laborales y tu Gerencia/Área/Subdirección se completan automáticamente.</p>
+            <div class="perm-eyebrow">Recursos Humanos · Acceso del personal</div>
+            <h2>Gestioná tus permisos de salida</h2>
+            <p>Ingresá para presentar una solicitud, consultar su estado y revisar tus permisos anteriores.</p>
+            <div class="perm-login-steps" aria-label="Cómo funciona">
+              <span><b>1</b> Ingresá</span><span><b>2</b> Solicitá</span><span><b>3</b> Seguí el estado</span>
+            </div>
             <form id="local_login_form" class="perm-login-form" autocomplete="on">
               <div class="perm-field">
                 <label for="login_usuario">Número de legajo</label>
-                <input id="login_usuario" name="username" autocomplete="username" required autofocus>
+                <input id="login_usuario" name="username" autocomplete="username" inputmode="numeric" placeholder="Tu número de legajo" required autofocus>
               </div>
               <div class="perm-field">
                 <label for="login_clave">DNI</label>
-                <input id="login_clave" name="password" type="password" inputmode="numeric" autocomplete="current-password" required>
+                <input id="login_clave" name="password" type="password" inputmode="numeric" autocomplete="current-password" placeholder="Tu DNI, sin puntos" required>
               </div>
-              <button class="perm-primary" id="login_submit" type="submit">Ingresar al sistema</button>
+              <button class="perm-primary" id="login_submit" type="submit">Ingresar a mis permisos <span aria-hidden="true">→</span></button>
               <div id="login_status" class="perm-login-status" aria-live="polite"></div>
             </form>
           </div>
           <aside class="perm-login-help">
-            <span class="perm-kicker">Ayuda y actualización de datos</span>
-            <h3>¿Tu legajo, Gerencia/Área/Subdirección u horario no son correctos?</h3>
-            <p>No modifiques datos laborales desde una solicitud. Comunicate con Recursos Humanos para que la información quede actualizada en el sistema.</p>
-            <button class="perm-copy-email" data-copy-rrhh>Copiar email de RR.HH.</button>
+            <span class="perm-kicker">Te acompaña Recursos Humanos</span>
+            <h3>Tu trámite, claro de principio a fin.</h3>
+            <p>Presentá tu permiso y consultá en qué etapa se encuentra. Tus datos laborales se completan automáticamente al ingresar.</p>
+            <div class="perm-help-divider"></div>
+            <strong>¿Algún dato incorrecto o necesitás ayuda?</strong>
+            <p>Comunicate con Recursos Humanos para corregir tu legajo, área u horario.</p>
+            <button class="perm-copy-email" data-copy-rrhh>Copiar correo de RR.HH.</button>
             <strong class="perm-support-email">ersep.capacitaciones@gmail.com</strong>
           </aside>
         </div>
@@ -86,12 +90,12 @@
         <div class="perm-view active" data-view-panel="dashboard">
           <div class="perm-hero">
             <div class="perm-hero-card">
-              <div class="perm-eyebrow">Gestión digital ERSeP</div>
+              <div class="perm-eyebrow">Mis trámites · Recursos Humanos</div>
               <h2 id="dashboard_greeting">Buen día</h2>
               <p>Registrá tu salida, enviála a la jefatura de tu Gerencia/Área/Subdirección y seguí el trámite hasta su verificación por Recursos Humanos.</p>
               <div class="perm-hero-actions">
-                <button class="perm-primary" data-go="nuevo">＋ Crear nuevo permiso</button>
-                <button class="perm-hero-link" data-go="mios">Ver mis solicitudes →</button>
+                <button class="perm-primary" data-go="nuevo"><span aria-hidden="true">＋</span> Solicitar un permiso <span aria-hidden="true">→</span></button>
+                <button class="perm-secondary perm-track-btn" data-go="mios">Ver el estado de mis permisos <span aria-hidden="true">→</span></button>
               </div>
             </div>
             <div class="perm-contact-card">
@@ -198,8 +202,8 @@
                 </div>
 
                 <div class="perm-form-actions">
-                  <button type="button" class="perm-secondary" id="save_draft_btn">Guardar borrador</button>
-                  <button type="submit" class="perm-primary">Enviar a autorización</button>
+                  <button type="button" class="perm-secondary" id="save_draft_btn">Guardar para terminar después</button>
+                  <button type="submit" class="perm-primary">Enviar solicitud a mi jefatura →</button>
                 </div>
               </form>
             </div>

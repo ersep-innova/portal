@@ -456,3 +456,83 @@ button { cursor: pointer; }
   .perm-timeline-item:not(:last-child)::before { left: 8px; }
   .perm-timeline-card { padding: 12px; }
 }
+
+/* Recursos Humanos: lectura cómoda y acciones principales visibles */
+:root {
+  --perm-bg: #f6f4f2;
+  --perm-ink: #27262a;
+  --perm-muted: #616269;
+  --perm-border: #e5e0de;
+  --perm-red: #87162c;
+  --perm-red-bright: #a5203c;
+  --shadow-md: 0 18px 55px rgba(62,38,46,.09);
+}
+body { font-size: 14px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #bb7382;
+  outline-offset: 3px;
+}
+.perm-service-bar { height: 4px; grid-template-columns: 1fr; background: var(--perm-red); }
+.perm-service-bar span { display: none; }
+.perm-topbar { min-height: 88px; }
+.perm-title-wrap h1 { font-size: clamp(20px,2vw,27px); }
+.perm-title-wrap p { font-size: 12px; }
+.perm-kicker, .perm-eyebrow { font-size: 11px; letter-spacing: .09em; }
+.perm-sidebar { background: #29282c; }
+.perm-brand strong { font-size: 15px; }
+.perm-brand span, .perm-nav button { font-size: 12.5px; }
+.perm-nav button { min-height: 46px; }
+.perm-nav button.active { color: var(--perm-red); }
+.perm-login {
+  min-height: calc(100vh - 92px);
+  background: radial-gradient(circle at 12% 15%, #f5e7e8 0, transparent 34%), #f6f4f2;
+  padding: clamp(22px,5vw,65px) 18px;
+}
+.perm-login-layout { width: min(1080px,100%); grid-template-columns: minmax(0,1.12fr) minmax(290px,.72fr); gap: 22px; }
+.perm-login-card { border-radius: 20px; padding: clamp(28px,4vw,52px); }
+.perm-login-logo { width: 154px; margin-bottom: 25px; }
+.perm-login-card h2 { font-size: clamp(27px,3vw,37px); line-height: 1.13; letter-spacing: -.045em; max-width: 500px; }
+.perm-login-card > p { font-size: 14px; line-height: 1.65; max-width: 490px; }
+.perm-login-steps { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.perm-login-steps span { display: inline-flex; align-items: center; gap: 7px; color: #505158; font-size: 12px; font-weight: 700; }
+.perm-login-steps span:not(:last-child)::after { content: "›"; margin: 0 5px; color: #b5a9aa; }
+.perm-login-steps b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; color: var(--perm-red); background: #f8e8eb; font-size: 11px; }
+.perm-login-form { margin-top: 27px; gap: 17px; }
+.perm-field label { font-size: 12px; }
+.perm-field input, .perm-field select, .perm-field textarea { min-height: 44px; font-size: 13px; }
+.perm-login-form input { min-height: 52px; padding: 12px 15px; font-size: 15px; }
+.perm-login-form .perm-primary { min-height: 54px; margin-top: 4px; font-size: 14px; display: flex; align-items: center; justify-content: center; gap: 10px; }
+.perm-login-status { font-size: 12px; line-height: 1.5; }
+.perm-login-help { border-radius: 20px; background: #29282c; padding: clamp(27px,3vw,38px); }
+.perm-login-help h3 { font-size: clamp(22px,2.2vw,29px); letter-spacing: -.025em; }
+.perm-login-help p { font-size: 13px; line-height: 1.65; }
+.perm-login-help > strong:not(.perm-support-email) { font-size: 14px; line-height: 1.4; }
+.perm-help-divider { width: 100%; height: 1px; margin: 8px 0 20px; background: rgba(255,255,255,.18); }
+.perm-login-help .perm-copy-email { min-height: 45px; font-size: 12px; }
+.perm-login-help .perm-support-email { font-size: 12px; overflow-wrap: anywhere; }
+.perm-primary, .perm-secondary, .perm-copy-email { min-height: 43px; font-size: 12px; }
+.perm-hero-card { background: #fff; }
+.perm-hero-card::after { display: none; }
+.perm-hero-card h2 { font-size: clamp(27px,3vw,37px); }
+.perm-hero-card p { font-size: 14px; }
+.perm-hero-actions { gap: 12px; margin-top: 27px; }
+.perm-hero-actions .perm-primary, .perm-track-btn { min-height: 55px; padding: 13px 18px; font-size: 14px; gap: 10px; }
+.perm-hero-actions .perm-primary { box-shadow: 0 9px 22px rgba(135,22,44,.2); }
+.perm-track-btn { border-color: #cdbcc0; color: var(--perm-red); }
+.perm-track-btn:hover { border-color: var(--perm-red); background: #fff9fa; }
+.perm-form-actions .perm-primary { min-height: 52px; padding: 12px 20px; font-size: 13px; }
+.perm-form-actions .perm-secondary { min-height: 52px; padding: 12px 18px; font-size: 13px; }
+.perm-page-heading p, .perm-card-header p { font-size: 12px; line-height: 1.55; }
+@media (max-width: 980px) {
+  .perm-login-layout { grid-template-columns: 1fr; max-width: 650px; }
+  .perm-login-help { padding: 28px; }
+}
+@media (max-width: 720px) {
+  .perm-login { min-height: auto; padding: 20px 12px 36px; }
+  .perm-login-card, .perm-login-help { padding: 26px 22px; }
+  .perm-title-wrap h1 { font-size: 19px; }
+  .perm-title-wrap p { display: block; font-size: 11px; }
+  .perm-title-wrap .perm-kicker { display: inline-block; font-size: 9px; }
+  .perm-hero-actions { display: grid; }
+  .perm-hero-actions button { width: 100%; justify-content: center; }
+}
